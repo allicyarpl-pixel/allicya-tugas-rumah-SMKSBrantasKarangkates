@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Allicya Bunga | Kalkulator Nilai</title>
+  <link rel="icon" href="img/foto-profil.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/kalkulator.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <h1>Allicya Bunga</h1>
+      <nav class="menu-laptop">
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="proyek.html">Proyek</a></li>
+          <li><a href="kalkulator.html">Kalkulator</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+      </nav>
+      <!-- Tantangan: menu ponsel yang bisa dibuka-tutup -->
+      <details class="menu-ponsel">
+        <summary>Menu</summary>
+        <nav>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="proyek.html">Proyek</a></li>
+            <li><a href="kalkulator.html">Kalkulator</a></li>
+            <li><a href="kontak.html">Kontak</a></li>
+          </ul>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <section class="kartu">
+        <h2>Kalkulator Nilai</h2>
+        <p>Masukkan nilai tugas, UTS, dan UAS, lalu tekan Hitung untuk melihat rata-rata dan predikatnya.</p>
+
+        <p>
+          <label for="tugas">Nilai Tugas</label><br>
+          <input type="number" id="tugas" placeholder="Contoh: 85">
+        </p>
+        <p>
+          <label for="uts">Nilai UTS</label><br>
+          <input type="number" id="uts" placeholder="Contoh: 78">
+        </p>
+        <p>
+          <label for="uas">Nilai UAS</label><br>
+          <input type="number" id="uas" placeholder="Contoh: 89">
+        </p>
+        <button type="button" id="hitung">Hitung</button>
+        <p id="hasil"></p>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>Kontak: <a href="mailto:allicyarpl@gmail.com">allicyarpl@gmail.com</a> |
+      <a href="https://github.com/" target="_blank">GitHub</a> |
+      <a href="https://www.youtube.com/" target="_blank">YouTube</a></p>
+    <p>&copy; 2026 Bunga. Dibuat di Kelas Industri UBIG.</p>
+  </footer>
+</body>
+</html>
